@@ -1,0 +1,617 @@
+{
+ "cursos": [
+  {
+   "id": 101,
+   "name": "Matéria Inventada A - Campus X - 2026/2",
+   "course_code": "COD101",
+   "apply_assignment_group_weights": false,
+   "term": {
+    "name": "Graduação - 2026/2"
+   },
+   "teachers": [
+    {
+     "display_name": "Professor Exemplo Dois"
+    },
+    {
+     "display_name": "Professora Exemplo Um"
+    }
+   ],
+   "enrollments": [
+    {
+     "type": "student",
+     "computed_current_score": 78.95
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "name": "Matéria Inventada B - Campus X - 2026/2",
+   "course_code": "COD102",
+   "apply_assignment_group_weights": true,
+   "term": {
+    "name": "Graduação - 2026/2"
+   },
+   "teachers": [
+    {
+     "display_name": "Professora Exemplo Um"
+    }
+   ],
+   "enrollments": [
+    {
+     "type": "student",
+     "computed_current_score": 55
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "name": "Matéria Inventada C - Campus X - 2026/1",
+   "course_code": "COD103",
+   "apply_assignment_group_weights": false,
+   "term": {
+    "name": "Graduação - 2026/1"
+   },
+   "teachers": [],
+   "enrollments": [
+    {
+     "type": "student",
+     "computed_current_score": null
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "name": "⠀",
+   "course_code": "Espaço de Avisos",
+   "apply_assignment_group_weights": false,
+   "term": {
+    "name": "Graduação - 2026/2"
+   },
+   "teachers": [
+    {
+     "display_name": "Professora Exemplo Um"
+    }
+   ],
+   "enrollments": [
+    {
+     "type": "student",
+     "computed_current_score": null
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "name": "Matéria Fechada - Campus X - 2026/2",
+   "course_code": "COD105",
+   "apply_assignment_group_weights": false,
+   "term": {
+    "name": "Graduação - 2026/2"
+   },
+   "teachers": [
+    {
+     "display_name": "Professora Exemplo Um"
+    }
+   ],
+   "enrollments": [
+    {
+     "type": "student",
+     "computed_current_score": null
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "name": "Matéria Inventada D - Campus X - 2026/2",
+   "course_code": "COD106",
+   "apply_assignment_group_weights": false,
+   "term": {
+    "name": "Graduação - 2026/2"
+   },
+   "teachers": [
+    {
+     "display_name": "Professor Exemplo Dois"
+    }
+   ],
+   "enrollments": [
+    {
+     "type": "student",
+     "computed_current_score": 40
+    }
+   ]
+  }
+ ],
+ "grupos": {
+  "101": [
+   {
+    "id": 12,
+    "name": "Trabalhos",
+    "position": 2,
+    "group_weight": 40,
+    "rules": {}
+   },
+   {
+    "id": 11,
+    "name": "Provas",
+    "position": 1,
+    "group_weight": 60,
+    "rules": {}
+   }
+  ],
+  "102": [
+   {
+    "id": 21,
+    "name": "Provas",
+    "position": 1,
+    "group_weight": 60,
+    "rules": {}
+   },
+   {
+    "id": 22,
+    "name": "Listas de exercícios",
+    "position": 2,
+    "group_weight": 40,
+    "rules": {
+     "drop_lowest": 1
+    }
+   }
+  ],
+  "103": null,
+  "104": [
+   {
+    "id": 41,
+    "name": "Tarefas",
+    "position": 1,
+    "group_weight": 0,
+    "rules": {}
+   }
+  ],
+  "105": null,
+  "106": [
+   {
+    "id": 61,
+    "name": "Avaliações",
+    "position": 1,
+    "group_weight": 0,
+    "rules": {}
+   }
+  ]
+ },
+ "atividades": {
+  "101": [
+   {
+    "id": 1004,
+    "name": "Prova 2",
+    "assignment_group_id": 11,
+    "points_possible": 30,
+    "due_at": "2026-12-10T22:00:00Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1004",
+    "submission": null
+   },
+   {
+    "id": 1001,
+    "name": "Prova 1",
+    "assignment_group_id": 11,
+    "points_possible": 30,
+    "due_at": "2026-09-20T22:00:00Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1001",
+    "submission": null
+   },
+   {
+    "id": 1002,
+    "name": "Trabalho em grupo: entrega do relatório final com título bem comprido",
+    "assignment_group_id": 12,
+    "points_possible": 20,
+    "due_at": "2026-10-16T02:59:59Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1002",
+    "submission": null
+   },
+   {
+    "id": 1003,
+    "name": "Questionário com pergunta aberta",
+    "assignment_group_id": 12,
+    "points_possible": 7.5,
+    "due_at": "2026-11-02T02:59:59Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1003",
+    "submission": null
+   },
+   {
+    "id": 1005,
+    "name": "Seminário",
+    "assignment_group_id": 12,
+    "points_possible": 7.5,
+    "due_at": null,
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1005",
+    "submission": null
+   },
+   {
+    "id": 1006,
+    "name": "Atividade dispensada",
+    "assignment_group_id": 12,
+    "points_possible": 10,
+    "due_at": "2026-10-01T02:59:59Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1006",
+    "submission": null
+   },
+   {
+    "id": 1007,
+    "name": "Treino que não conta",
+    "assignment_group_id": 12,
+    "points_possible": 5,
+    "due_at": "2026-08-20T02:59:59Z",
+    "grading_type": "points",
+    "omit_from_final_grade": true,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1007",
+    "submission": null
+   },
+   {
+    "id": 1008,
+    "name": "Resumo do capítulo",
+    "assignment_group_id": 12,
+    "points_possible": 5,
+    "due_at": "2026-11-20T02:59:59Z",
+    "grading_type": "pass_fail",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1008",
+    "submission": null
+   },
+   {
+    "id": 1009,
+    "name": "Apresentação da turma",
+    "assignment_group_id": 12,
+    "points_possible": null,
+    "due_at": null,
+    "grading_type": "not_graded",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1009",
+    "submission": null
+   }
+  ],
+  "102": [
+   {
+    "id": 2001,
+    "name": "Prova única",
+    "assignment_group_id": 21,
+    "points_possible": 10,
+    "due_at": "2026-10-10T22:00:00Z",
+    "grading_type": "letter_grade",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/2001",
+    "submission": null
+   },
+   {
+    "id": 2002,
+    "name": "Prova final",
+    "assignment_group_id": 21,
+    "points_possible": 10,
+    "due_at": "2026-12-15T22:00:00Z",
+    "grading_type": "percent",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/2002",
+    "submission": null
+   },
+   {
+    "id": 2003,
+    "name": "Lista 1",
+    "assignment_group_id": 22,
+    "points_possible": 5,
+    "due_at": "2026-09-10T02:59:59Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/2003",
+    "submission": null
+   },
+   {
+    "id": 2004,
+    "name": "Lista 2",
+    "assignment_group_id": 22,
+    "points_possible": 5,
+    "due_at": "2026-10-10T02:59:59Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/2004",
+    "submission": null
+   }
+  ],
+  "103": [
+   {
+    "id": 3001,
+    "name": "Prova",
+    "assignment_group_id": 31,
+    "points_possible": 25,
+    "due_at": "2026-05-10T22:00:00Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/103/assignments/3001",
+    "submission": {
+     "assignment_id": 3001,
+     "user_id": 7,
+     "score": 22,
+     "grade": "22",
+     "excused": null,
+     "submitted_at": null,
+     "workflow_state": "graded",
+     "late": false,
+     "seconds_late": 0,
+     "missing": false,
+     "cached_due_date": null,
+     "submission_comments": []
+    }
+   }
+  ],
+  "104": [],
+  "105": null,
+  "106": [
+   {
+    "id": 6001,
+    "name": "Prova 1",
+    "assignment_group_id": 61,
+    "points_possible": 50,
+    "due_at": "2026-09-30T22:00:00Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/106/assignments/6001",
+    "submission": null
+   },
+   {
+    "id": 6002,
+    "name": "Prova 2",
+    "assignment_group_id": 61,
+    "points_possible": 50,
+    "due_at": "2026-11-30T22:00:00Z",
+    "grading_type": "points",
+    "omit_from_final_grade": false,
+    "html_url": "https://pucminas.instructure.com/courses/106/assignments/6002",
+    "submission": null
+   }
+  ]
+ },
+ "entregas": {
+  "101": [
+   {
+    "assignment_id": 1001,
+    "user_id": 7,
+    "score": 24.5,
+    "grade": "24.5",
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "graded",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 1002,
+    "user_id": 7,
+    "score": 15,
+    "grade": "15",
+    "excused": null,
+    "submitted_at": "2026-10-17T05:30:00Z",
+    "workflow_state": "graded",
+    "late": true,
+    "seconds_late": 95401,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": [
+     {
+      "id": 2,
+      "author_id": 7,
+      "author_name": "Fulana de Tal Exemplo",
+      "created_at": "2026-10-20T12:00:00Z",
+      "comment": "Obrigada, vou rever a seção 3.",
+      "attachments": []
+     },
+     {
+      "id": 1,
+      "author_id": 50,
+      "author_name": "Professora Exemplo Um",
+      "created_at": "2026-10-19T18:30:00Z",
+      "comment": "Bom trabalho.\nFaltou <b>citar</b> as fontes na seção 3.",
+      "attachments": [
+       {
+        "display_name": "correcao.pdf"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "assignment_id": 1003,
+    "user_id": 7,
+    "score": 3,
+    "grade": "3",
+    "excused": null,
+    "submitted_at": "2026-11-01T20:00:00Z",
+    "workflow_state": "pending_review",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 1005,
+    "user_id": 7,
+    "score": null,
+    "grade": null,
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "unsubmitted",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 1006,
+    "user_id": 7,
+    "score": 0,
+    "grade": "0",
+    "excused": true,
+    "submitted_at": null,
+    "workflow_state": "graded",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 1007,
+    "user_id": 7,
+    "score": 5,
+    "grade": "5",
+    "excused": null,
+    "submitted_at": "2026-08-19T20:00:00Z",
+    "workflow_state": "graded",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 1008,
+    "user_id": 7,
+    "score": 5,
+    "grade": "complete",
+    "excused": null,
+    "submitted_at": "2026-11-18T20:00:00Z",
+    "workflow_state": "graded",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 1009,
+    "user_id": 7,
+    "score": null,
+    "grade": null,
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "unsubmitted",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   }
+  ],
+  "102": [
+   {
+    "assignment_id": 2001,
+    "user_id": 7,
+    "score": 6,
+    "grade": "C",
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "graded",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 2002,
+    "user_id": 7,
+    "score": null,
+    "grade": null,
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "unsubmitted",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 2003,
+    "user_id": 7,
+    "score": 0,
+    "grade": "0",
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "graded",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 2004,
+    "user_id": 7,
+    "score": null,
+    "grade": null,
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "unsubmitted",
+    "late": false,
+    "seconds_late": 0,
+    "missing": true,
+    "cached_due_date": null,
+    "submission_comments": [
+     {
+      "id": 3,
+      "author_id": 50,
+      "author_name": "Professora Exemplo Um",
+      "created_at": "2026-10-12T10:00:00Z",
+      "comment": "https://pucminas.instructure.com/courses/102/files/9",
+      "attachments": []
+     }
+    ]
+   }
+  ],
+  "103": null,
+  "104": [],
+  "105": null,
+  "106": [
+   {
+    "assignment_id": 6001,
+    "user_id": 7,
+    "score": 20,
+    "grade": "20",
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "graded",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   },
+   {
+    "assignment_id": 6002,
+    "user_id": 7,
+    "score": 18.5,
+    "grade": "18.5",
+    "excused": null,
+    "submitted_at": null,
+    "workflow_state": "graded",
+    "late": false,
+    "seconds_late": 0,
+    "missing": false,
+    "cached_due_date": null,
+    "submission_comments": []
+   }
+  ]
+ }
+}

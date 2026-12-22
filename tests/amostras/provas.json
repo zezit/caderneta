@@ -1,0 +1,429 @@
+{
+ "cursos": [
+  {
+   "id": 101,
+   "name": "Cálculo Imaginário - Campus X - 2026/2",
+   "course_code": "CALC",
+   "term": {
+    "name": "Graduação - 2026/2"
+   }
+  },
+  {
+   "id": 102,
+   "name": "Bancos de Teste - Campus X - 2026/2",
+   "course_code": "BD",
+   "term": {
+    "name": "Graduação - 2026/2"
+   }
+  },
+  {
+   "id": 103,
+   "name": "⠀",
+   "course_code": "LAB-EXEMPLO",
+   "term": null
+  }
+ ],
+ "tarefas": {
+  "101": [
+   {
+    "id": 1,
+    "name": "Lista 1",
+    "due_at": "2026-12-23T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 10,
+    "submission_types": [
+     "online_upload"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/1",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 2,
+    "name": "Prova 2: integrais, séries; e limites",
+    "due_at": "2026-12-18T22:00:00Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 30,
+    "submission_types": [
+     "on_paper"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/2",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 3,
+    "name": "Avaliação Final",
+    "due_at": "2026-12-29T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 35,
+    "submission_types": [
+     "on_paper"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/3",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 4,
+    "name": "Prova de conceito do trabalho",
+    "due_at": "2026-12-11T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 2.5,
+    "submission_types": [
+     "online_upload"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/4",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "graded",
+     "submitted_at": "2026-12-10T20:00:00Z",
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 5,
+    "name": "Participação",
+    "due_at": null,
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 10,
+    "submission_types": [
+     "none"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/5",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 6,
+    "name": "Fórum de encerramento",
+    "due_at": null,
+    "lock_at": "2027-01-09T02:59:59Z",
+    "unlock_at": null,
+    "points_possible": null,
+    "submission_types": [
+     "discussion_topic"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/101/assignments/6",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": null,
+     "redo_request": false
+    }
+   }
+  ],
+  "102": [
+   {
+    "id": 20,
+    "name": "Teste de consultas",
+    "due_at": "2026-12-22T23:40:00Z",
+    "lock_at": null,
+    "unlock_at": "2026-12-22T22:00:00Z",
+    "points_possible": 5,
+    "submission_types": [
+     "online_quiz"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/20",
+    "quiz_id": 900,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 21,
+    "name": "Exame especial",
+    "due_at": "2026-12-29T13:00:00Z",
+    "lock_at": null,
+    "unlock_at": "2026-12-20T03:00:00Z",
+    "points_possible": 40,
+    "submission_types": [
+     "online_quiz"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/21",
+    "quiz_id": 901,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 22,
+    "name": "Pesquisa sobre a avaliação da disciplina",
+    "due_at": "2026-12-16T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 1,
+    "submission_types": [
+     "online_quiz"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/22",
+    "quiz_id": 902,
+    "submission": {
+     "workflow_state": "submitted",
+     "submitted_at": "2026-12-14T12:00:00Z",
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 23,
+    "name": "Laboratório externo",
+    "due_at": "2026-12-23T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 10,
+    "submission_types": [
+     "external_tool"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/23",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": null,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 24,
+    "name": "Relatório dispensado",
+    "due_at": "2026-12-05T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 10,
+    "submission_types": [
+     "online_upload"
+    ],
+    "allowed_attempts": -1,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/24",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "unsubmitted",
+     "submitted_at": null,
+     "excused": true,
+     "redo_request": false
+    }
+   },
+   {
+    "id": 25,
+    "name": "Projeto, segunda versão",
+    "due_at": "2026-12-23T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "points_possible": 10,
+    "submission_types": [
+     "online_upload"
+    ],
+    "allowed_attempts": 2,
+    "html_url": "https://pucminas.instructure.com/courses/102/assignments/25",
+    "quiz_id": null,
+    "submission": {
+     "workflow_state": "graded",
+     "submitted_at": "2026-12-01T12:00:00Z",
+     "excused": null,
+     "redo_request": true
+    }
+   }
+  ],
+  "103": null
+ },
+ "testes": {
+  "101": null,
+  "102": [
+   {
+    "id": 900,
+    "title": "Teste de consultas",
+    "quiz_type": "assignment",
+    "time_limit": 50,
+    "allowed_attempts": 2,
+    "points_possible": 5,
+    "due_at": "2026-12-22T23:40:00Z",
+    "lock_at": null,
+    "unlock_at": "2026-12-22T22:00:00Z",
+    "assignment_id": 20,
+    "html_url": "https://pucminas.instructure.com/courses/102/quizzes/900"
+   },
+   {
+    "id": 901,
+    "title": "Exame especial",
+    "quiz_type": "assignment",
+    "time_limit": 100,
+    "allowed_attempts": 1,
+    "points_possible": 40,
+    "due_at": "2026-12-29T13:00:00Z",
+    "lock_at": null,
+    "unlock_at": "2026-12-20T03:00:00Z",
+    "assignment_id": 21,
+    "html_url": "https://pucminas.instructure.com/courses/102/quizzes/901"
+   },
+   {
+    "id": 902,
+    "title": "Pesquisa sobre a avaliação da disciplina",
+    "quiz_type": "graded_survey",
+    "time_limit": null,
+    "allowed_attempts": 1,
+    "points_possible": 1,
+    "due_at": "2026-12-16T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "assignment_id": 22,
+    "html_url": "https://pucminas.instructure.com/courses/102/quizzes/902"
+   },
+   {
+    "id": 903,
+    "title": "Treino da unidade 3",
+    "quiz_type": "practice_quiz",
+    "time_limit": null,
+    "allowed_attempts": -1,
+    "points_possible": null,
+    "due_at": "2026-12-14T02:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "assignment_id": null,
+    "html_url": "https://pucminas.instructure.com/courses/102/quizzes/903"
+   },
+   {
+    "id": 904,
+    "title": "Avaliação de recuperação",
+    "quiz_type": "assignment",
+    "time_limit": null,
+    "allowed_attempts": 1,
+    "points_possible": 5,
+    "due_at": null,
+    "lock_at": null,
+    "unlock_at": null,
+    "assignment_id": null,
+    "html_url": "https://pucminas.instructure.com/courses/102/quizzes/904"
+   }
+  ],
+  "103": []
+ },
+ "eventos": [
+  [
+   {
+    "id": 50,
+    "title": "Revisão antes da prova",
+    "start_at": "2026-12-17T21:00:00Z",
+    "end_at": "2026-12-17T22:40:00Z",
+    "all_day": false,
+    "all_day_date": null,
+    "location_name": "Prédio 3, sala 201",
+    "context_code": "course_101",
+    "effective_context_code": null,
+    "hidden": false,
+    "html_url": "https://pucminas.instructure.com/calendar?event_id=50"
+   },
+   {
+    "id": 51,
+    "title": "Semana de projetos",
+    "start_at": "2026-12-07T13:00:00Z",
+    "end_at": "2026-12-09T21:00:00Z",
+    "all_day": false,
+    "all_day_date": null,
+    "location_name": null,
+    "context_code": "course_102",
+    "effective_context_code": null,
+    "hidden": false,
+    "html_url": "https://pucminas.instructure.com/calendar?event_id=51"
+   },
+   {
+    "id": 52,
+    "title": "Aula de campo",
+    "start_at": "2026-12-15T03:00:00Z",
+    "end_at": "2026-12-15T03:00:00Z",
+    "all_day": false,
+    "all_day_date": null,
+    "location_name": null,
+    "context_code": "course_102",
+    "effective_context_code": null,
+    "hidden": true,
+    "html_url": "https://pucminas.instructure.com/calendar?event_id=52"
+   },
+   {
+    "id": 53,
+    "title": "Aula de campo, turma 1",
+    "start_at": "2026-12-15T03:00:00Z",
+    "end_at": "2026-12-15T03:00:00Z",
+    "all_day": true,
+    "all_day_date": "2026-12-15",
+    "location_name": null,
+    "context_code": "course_section_7",
+    "effective_context_code": "course_102",
+    "hidden": false,
+    "html_url": "https://pucminas.instructure.com/calendar?event_id=53"
+   }
+  ],
+  [
+   {
+    "id": 60,
+    "title": "Encontro do grupo",
+    "start_at": "2027-02-10T17:00:00Z",
+    "end_at": "2027-02-10T17:00:00Z",
+    "all_day": false,
+    "all_day_date": null,
+    "location_name": null,
+    "context_code": "user_9",
+    "effective_context_code": null,
+    "hidden": false,
+    "html_url": "https://pucminas.instructure.com/calendar?event_id=60"
+   },
+   {
+    "id": 61,
+    "title": "Sem dia",
+    "start_at": null,
+    "end_at": null,
+    "all_day": false,
+    "all_day_date": null,
+    "location_name": null,
+    "context_code": "user_9",
+    "effective_context_code": null,
+    "hidden": false,
+    "html_url": "https://pucminas.instructure.com/calendar?event_id=61"
+   }
+  ],
+  null
+ ]
+}

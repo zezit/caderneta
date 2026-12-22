@@ -1,0 +1,339 @@
+{
+ "cursos": [
+  {
+   "id": 11,
+   "name": "Cálculo Inventado I - Campus X - 2026/2",
+   "course_code": "CI1",
+   "term": {
+    "name": "Graduação - 2026/2"
+   }
+  },
+  {
+   "id": 12,
+   "name": "⠀",
+   "course_code": "REDES-EX",
+   "term": {
+    "name": "Graduação - 2026/2"
+   }
+  },
+  {
+   "id": 13,
+   "name": "Oficina Fechada - Campus X - 2026/2",
+   "course_code": "OF",
+   "term": null
+  }
+ ],
+ "avisos": {
+  "11": [
+   {
+    "id": 101,
+    "title": "Prova <img src=x onerror=\"window.INVADIU=4\"> remarcada",
+    "autor": "Professora Amostra",
+    "posted_at": "2026-12-20T14:00:00Z",
+    "created_at": "2026-12-20T14:00:00Z",
+    "last_reply_at": "2026-12-20T14:00:00Z",
+    "read_state": "unread",
+    "unread_count": 0,
+    "discussion_subentry_count": 0,
+    "html_url": "https://pucminas.instructure.com/courses/11/discussion_topics/101",
+    "message": "<p>Prova na <b>quarta</b> na sala 201.</p><script>window.top.INVADIU=1;window.INVADIU=1</script><img src=\"x\" onerror=\"window.top.INVADIU=2\"><p><a href=\"javascript:window.top.INVADIU=3\">clique aqui</a></p>",
+    "attachments": [
+     {
+      "display_name": "lista-de-exercicios.pdf",
+      "url": "https://pucminas.instructure.com/files/900/download?download_frd=1&verifier=segredo900"
+     },
+     {
+      "display_name": "golpe.html",
+      "url": "javascript:window.INVADIU=5"
+     }
+    ]
+   },
+   {
+    "id": 102,
+    "title": "Material da última aula",
+    "autor": "Professora Amostra",
+    "posted_at": "2026-11-03T12:30:00Z",
+    "created_at": "2026-11-03T12:30:00Z",
+    "last_reply_at": "2026-11-04T10:00:00Z",
+    "read_state": "read",
+    "unread_count": 0,
+    "discussion_subentry_count": 1,
+    "html_url": "https://pucminas.instructure.com/courses/11/discussion_topics/102",
+    "message": "<p>Os slides estão na aba Módulos.</p><p><img src=\"https://pucminas.instructure.com/courses/11/files/903/preview?verifier=segredo903\" alt=\"mapa da sala\"></p><p>Bons estudos!</p>",
+    "attachments": []
+   }
+  ],
+  "12": [
+   {
+    "id": 103,
+    "title": "Aviso sem data nem autor",
+    "autor": null,
+    "posted_at": null,
+    "created_at": null,
+    "last_reply_at": null,
+    "read_state": "read",
+    "unread_count": 0,
+    "discussion_subentry_count": 0,
+    "html_url": "https://pucminas.instructure.com/courses/11/discussion_topics/103",
+    "message": "",
+    "attachments": []
+   }
+  ],
+  "13": null
+ },
+ "topicos": {
+  "11": [
+   {
+    "id": 201,
+    "title": "Fórum de dúvidas",
+    "autor": "Professora Amostra",
+    "posted_at": "2026-08-10T12:00:00Z",
+    "created_at": "2026-08-10T12:00:00Z",
+    "last_reply_at": "2026-12-18T23:30:00Z",
+    "read_state": "read",
+    "unread_count": 2,
+    "discussion_subentry_count": 5,
+    "html_url": "https://pucminas.instructure.com/courses/11/discussion_topics/201",
+    "message": "<p>Use este espaço para perguntar.</p>",
+    "attachments": []
+   },
+   {
+    "id": 202,
+    "title": "Apresentem-se",
+    "autor": "Professora Amostra",
+    "posted_at": "2026-08-05T12:00:00Z",
+    "created_at": "2026-08-05T12:00:00Z",
+    "last_reply_at": "2026-08-20T12:00:00Z",
+    "read_state": "read",
+    "unread_count": 0,
+    "discussion_subentry_count": 3,
+    "html_url": "https://pucminas.instructure.com/courses/11/discussion_topics/202",
+    "message": "<p>Conte de onde você é.</p>",
+    "attachments": []
+   }
+  ],
+  "12": [],
+  "13": null
+ },
+ "respostas": {
+  "102": [
+   {
+    "id": 501,
+    "parent_id": null,
+    "autor": "Beltrano Inventado",
+    "created_at": "2026-11-04T10:00:00Z",
+    "message": "<p>Obrigado!</p>",
+    "deleted": false,
+    "attachments": []
+   }
+  ],
+  "201": [
+   {
+    "id": 603,
+    "parent_id": 601,
+    "autor": "Professora Amostra",
+    "created_at": "2026-12-11T09:00:00Z",
+    "message": "<p>Sim, até o item 4.</p>",
+    "deleted": false,
+    "attachments": []
+   },
+   {
+    "id": 601,
+    "parent_id": null,
+    "autor": "Beltrano Inventado",
+    "created_at": "2026-12-10T09:00:00Z",
+    "message": "<p>Cai <i>integral</i> na prova?</p><img src=x onerror=\"window.INVADIU=6\">",
+    "deleted": false,
+    "attachments": []
+   },
+   {
+    "id": 602,
+    "parent_id": null,
+    "autor": null,
+    "created_at": "2026-12-10T18:00:00Z",
+    "message": "",
+    "deleted": true,
+    "attachments": []
+   },
+   {
+    "id": 604,
+    "parent_id": 602,
+    "autor": "Ciclana Fictícia",
+    "created_at": "2026-12-12T09:00:00Z",
+    "message": "<p>Também tenho essa dúvida.</p>",
+    "deleted": false,
+    "attachments": [
+     {
+      "display_name": "rascunho.jpg",
+      "url": "https://pucminas.instructure.com/files/901/download?verifier=segredo901"
+     }
+    ]
+   },
+   {
+    "id": 605,
+    "parent_id": 999,
+    "autor": "Ciclana Fictícia",
+    "created_at": "2026-12-18T23:30:00Z",
+    "message": "<p>Alguém tem o gabarito?</p>",
+    "deleted": false,
+    "attachments": []
+   }
+  ],
+  "202": null
+ },
+ "conversas": {
+  "total": 7,
+  "itens": [
+   {
+    "id": 301,
+    "subject": "Trabalho em grupo",
+    "workflow_state": "unread",
+    "last_message": "",
+    "last_message_at": "2026-12-21T01:10:00Z",
+    "context_name": "Cálculo Inventado I - Campus X - 2026/2",
+    "context_code": "course_11",
+    "audience": [
+     2
+    ],
+    "participants": [
+     {
+      "id": 1,
+      "name": "Fulana de Tal Exemplo"
+     },
+     {
+      "id": 2,
+      "name": "Beltrano Inventado"
+     }
+    ],
+    "messages": [
+     {
+      "id": 3,
+      "author_id": 2,
+      "created_at": "2026-12-21T01:10:00Z",
+      "body": "Fechado! O texto está em https://pucminas.instructure.com/courses/11/files/904/download?verifier=segredo904 e o convite em https://exemplo.invalid/entrar?token=abc\n<script>window.INVADIU=7</script>",
+      "attachments": [],
+      "forwarded_messages": []
+     },
+     {
+      "id": 2,
+      "author_id": 1,
+      "created_at": "2026-12-20T22:05:00Z",
+      "body": "Posso ficar com a introdução.\n\nAbraço",
+      "attachments": [],
+      "forwarded_messages": []
+     },
+     {
+      "id": 1,
+      "author_id": 2,
+      "created_at": "2026-12-20T21:00:00Z",
+      "body": "Oi! Vamos dividir as partes?",
+      "attachments": [
+       {
+        "display_name": "divisao.docx",
+        "url": "https://pucminas.instructure.com/files/902/download?verifier=segredo902"
+       }
+      ],
+      "forwarded_messages": []
+     }
+    ]
+   },
+   {
+    "id": 302,
+    "subject": "",
+    "workflow_state": "read",
+    "last_message": "",
+    "last_message_at": "2026-10-02T15:00:00Z",
+    "context_name": "Turma Antiga - Campus X - 2025/1",
+    "context_code": "course_77",
+    "audience": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "participants": [
+     {
+      "id": 1,
+      "name": "Fulana de Tal Exemplo"
+     },
+     {
+      "id": 3,
+      "name": "Ciclana Fictícia"
+     },
+     {
+      "id": 4,
+      "name": "Deltrano Exemplo"
+     },
+     {
+      "id": 5,
+      "name": "Eltrana Modelo"
+     },
+     {
+      "id": 6,
+      "name": "Feltrano Teste"
+     }
+    ],
+    "messages": [
+     {
+      "id": 5,
+      "author_id": 3,
+      "created_at": "2026-10-02T15:00:00Z",
+      "body": "Segue o recado da secretaria.",
+      "attachments": [],
+      "forwarded_messages": [
+       {
+        "id": 4,
+        "author_id": 9,
+        "created_at": "2026-10-01T15:00:00Z",
+        "body": "Biblioteca fechada na sexta.",
+        "attachments": [],
+        "forwarded_messages": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 303,
+    "subject": null,
+    "workflow_state": "read",
+    "last_message": "Começo da mensagem que não abriu…",
+    "last_message_at": "2026-09-01T15:00:00Z",
+    "context_name": null,
+    "context_code": null,
+    "audience": [
+     3
+    ],
+    "participants": [
+     {
+      "id": 1,
+      "name": "Fulana de Tal Exemplo"
+     },
+     {
+      "id": 3,
+      "name": "Ciclana Fictícia"
+     }
+    ],
+    "messages": null
+   },
+   {
+    "id": 304,
+    "subject": "Só para mim",
+    "workflow_state": "read",
+    "last_message": "",
+    "last_message_at": null,
+    "context_name": null,
+    "context_code": null,
+    "audience": [],
+    "participants": [
+     {
+      "id": 1,
+      "name": "Fulana de Tal Exemplo"
+     }
+    ],
+    "messages": []
+   }
+  ]
+ },
+ "pendentes": []
+}

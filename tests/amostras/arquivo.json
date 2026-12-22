@@ -1,0 +1,388 @@
+{
+ "cursos": [
+  {
+   "id": 202,
+   "name": "Algoritmos de Mentira - Campus X - 2025/1",
+   "course_code": "X",
+   "term": {
+    "name": "Graduação - 2025/1"
+   },
+   "media": 71.25,
+   "atividades": [
+    {
+     "id": 21,
+     "name": "Projeto fictício",
+     "due_at": "2025-06-10T02:59:59Z",
+     "points_possible": 40,
+     "submission_types": [
+      "online_upload"
+     ],
+     "submission": {
+      "score": 31.5,
+      "excused": false,
+      "workflow_state": "graded",
+      "submitted_at": "2025-06-09T20:00:00Z",
+      "attachments": [
+       {
+        "id": 902,
+        "display_name": "projeto-final-v2.zip",
+        "size": 5242880,
+        "content-type": "application/zip",
+        "created_at": "2025-06-09T20:00:00Z",
+        "locked_for_user": false
+       },
+       {
+        "id": 901,
+        "display_name": "projeto-final.zip",
+        "size": 4194304,
+        "content-type": "application/zip",
+        "created_at": "2025-06-08T20:00:00Z",
+        "locked_for_user": false
+       }
+      ]
+     }
+    }
+   ],
+   "arquivos": null,
+   "modulos": [
+    {
+     "id": 1,
+     "position": 1,
+     "name": "Unidade 1",
+     "items": [
+      {
+       "id": 1,
+       "position": 1,
+       "title": "Slides da unidade 1.pptx",
+       "type": "File",
+       "content_id": 601,
+       "locked_for_user": false
+      },
+      {
+       "id": 2,
+       "position": 2,
+       "title": "Gabarito trancado.pdf",
+       "type": "File",
+       "content_id": 602,
+       "locked_for_user": true
+      },
+      {
+       "id": 3,
+       "position": 3,
+       "title": "Fórum de dúvidas",
+       "type": "Discussion",
+       "content_id": 7,
+       "locked_for_user": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "name": "Cálculo Imaginário I - Campus X - 2025/2",
+   "course_code": "X",
+   "term": {
+    "name": "Graduação - 2025/2"
+   },
+   "media": 87.5,
+   "atividades": [
+    {
+     "id": 12,
+     "name": "Prova 2",
+     "due_at": "2025-11-20T13:00:00Z",
+     "points_possible": 30,
+     "submission_types": [
+      "on_paper"
+     ],
+     "submission": {
+      "score": null,
+      "excused": false,
+      "workflow_state": "unsubmitted",
+      "submitted_at": null,
+      "attachments": []
+     }
+    },
+    {
+     "id": 11,
+     "name": "Prova 1",
+     "due_at": "2025-09-15T13:00:00Z",
+     "points_possible": 30,
+     "submission_types": [
+      "on_paper"
+     ],
+     "submission": {
+      "score": 24.5,
+      "excused": false,
+      "workflow_state": "graded",
+      "submitted_at": null,
+      "attachments": []
+     }
+    },
+    {
+     "id": 13,
+     "name": "Lista opcional <1>",
+     "due_at": null,
+     "points_possible": null,
+     "submission_types": [
+      "online_upload"
+     ],
+     "submission": {
+      "score": null,
+      "excused": false,
+      "workflow_state": "unsubmitted",
+      "submitted_at": null,
+      "attachments": []
+     }
+    },
+    {
+     "id": 14,
+     "name": "Questionário 1",
+     "due_at": "2025-10-02T02:59:59Z",
+     "points_possible": 10,
+     "submission_types": [
+      "online_quiz"
+     ],
+     "submission": {
+      "score": null,
+      "excused": false,
+      "workflow_state": "submitted",
+      "submitted_at": "2025-10-01T18:00:00Z",
+      "attachments": [
+       {
+        "id": 911,
+        "display_name": "respostas",
+        "size": 2048,
+        "content-type": "text/markdown",
+        "created_at": "2025-10-01T18:00:00Z",
+        "locked_for_user": false
+       },
+       {
+        "id": 912,
+        "display_name": "Rascunho preso.pdf",
+        "size": 4096,
+        "content-type": "application/pdf",
+        "created_at": null,
+        "locked_for_user": true
+       },
+       {
+        "id": 505,
+        "display_name": "dados",
+        "size": 300,
+        "content-type": "application/octet-stream",
+        "created_at": "2025-10-01T17:00:00Z",
+        "locked_for_user": false
+       }
+      ]
+     }
+    },
+    {
+     "id": 15,
+     "name": "Trabalho em grupo com um nome bastante comprido para caber na tabela sem estragar a tela",
+     "due_at": "2025-11-01T02:59:59Z",
+     "points_possible": 20.5,
+     "submission_types": [
+      "online_upload"
+     ],
+     "submission": {
+      "score": null,
+      "excused": true,
+      "workflow_state": "unsubmitted",
+      "submitted_at": null,
+      "attachments": []
+     }
+    },
+    {
+     "id": 16,
+     "name": "Atividade sem envio",
+     "due_at": null,
+     "points_possible": 5,
+     "submission_types": null,
+     "submission": {
+      "score": null,
+      "excused": false,
+      "workflow_state": null,
+      "submitted_at": null,
+      "attachments": []
+     }
+    }
+   ],
+   "arquivos": [
+    {
+     "id": 501,
+     "display_name": "Plano de ensino.pdf",
+     "size": 245760,
+     "mime_class": "pdf",
+     "created_at": "2025-08-04T12:00:00Z",
+     "locked_for_user": false
+    },
+    {
+     "id": 502,
+     "display_name": "aula-01-limites.pptx",
+     "size": 18874368,
+     "mime_class": "ppt",
+     "created_at": "2025-08-11T12:00:00Z",
+     "locked_for_user": false
+    },
+    {
+     "id": 503,
+     "display_name": "Gravação da aula de revisão.mp4",
+     "size": 1610612736,
+     "mime_class": "video",
+     "created_at": "2025-11-18T12:00:00Z",
+     "locked_for_user": false
+    },
+    {
+     "id": 504,
+     "display_name": "Prova antiga.pdf",
+     "size": 512000,
+     "mime_class": "pdf",
+     "created_at": "2025-09-01T12:00:00Z",
+     "locked_for_user": true
+    },
+    {
+     "id": 505,
+     "display_name": "dados",
+     "size": 300,
+     "mime_class": "file",
+     "created_at": "2025-09-02T12:00:00Z",
+     "locked_for_user": false
+    }
+   ],
+   "modulos": [
+    {
+     "id": 3,
+     "position": 2,
+     "name": "Integrais",
+     "items": []
+    },
+    {
+     "id": 2,
+     "position": 1,
+     "name": "Limites",
+     "items": [
+      {
+       "id": 5,
+       "position": 2,
+       "title": "",
+       "type": "SubHeader",
+       "content_id": null,
+       "locked_for_user": false
+      },
+      {
+       "id": 4,
+       "position": 1,
+       "title": "Aula 1",
+       "type": "File",
+       "content_id": 502,
+       "locked_for_user": false
+      },
+      {
+       "id": 6,
+       "position": 3,
+       "title": "Lista de exercícios.docx",
+       "type": "File",
+       "content_id": 506,
+       "locked_for_user": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "name": "⠀",
+   "course_code": "ESPACO-EXEMPLO",
+   "term": {
+    "name": null
+   },
+   "media": null,
+   "atividades": [],
+   "arquivos": [],
+   "modulos": []
+  },
+  {
+   "id": 204,
+   "name": null,
+   "course_code": null,
+   "term": {
+    "name": null
+   },
+   "media": null,
+   "atividades": null,
+   "arquivos": null,
+   "modulos": null
+  },
+  {
+   "id": 205,
+   "name": "Bancos de Teste - Campus X - 2025/1",
+   "course_code": "X",
+   "term": {
+    "name": "Graduação - 2025/1"
+   },
+   "media": null,
+   "atividades": null,
+   "arquivos": [
+    {
+     "id": 701,
+     "display_name": "Apostila.pdf",
+     "size": 3145728,
+     "mime_class": "pdf",
+     "created_at": "2025-02-10T12:00:00Z",
+     "locked_for_user": false
+    }
+   ],
+   "modulos": null
+  },
+  {
+   "id": 206,
+   "name": "Monitoria Fictícia - 2025/2",
+   "course_code": "X",
+   "term": {
+    "name": "Graduação - 2025/2"
+   },
+   "media": null,
+   "atividades": [],
+   "arquivos": [
+    {
+     "id": 801,
+     "display_name": "Manual do monitor.docx",
+     "size": 51200,
+     "mime_class": "doc",
+     "created_at": "2025-08-01T12:00:00Z",
+     "locked_for_user": false
+    }
+   ],
+   "modulos": []
+  },
+  {
+   "id": 207,
+   "name": "Estruturas de Faz de Conta - Campus X - 2024/2",
+   "course_code": "X",
+   "term": {
+    "name": "Graduação - 2024/2"
+   },
+   "media": 60,
+   "atividades": [
+    {
+     "id": 71,
+     "name": "Prova única",
+     "due_at": "2024-11-20T13:00:00Z",
+     "points_possible": 100,
+     "submission_types": [
+      "on_paper"
+     ],
+     "submission": {
+      "score": 60,
+      "excused": false,
+      "workflow_state": "graded",
+      "submitted_at": null,
+      "attachments": []
+     }
+    }
+   ],
+   "arquivos": [],
+   "modulos": []
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "cursos": [
+  {
+   "curso": {
+    "id": 11,
+    "name": "Cálculo Inventado - Campus X - 2026/2",
+    "course_code": "CALC",
+    "term": {
+     "name": "Graduação - 2026/2"
+    }
+   },
+   "modulos": [
+    {
+     "id": 102,
+     "position": 2,
+     "name": "Unidade 2: Derivadas",
+     "items": [
+      {
+       "id": 5,
+       "position": 1,
+       "type": "ExternalUrl",
+       "title": "Vídeo sobre derivadas",
+       "html_url": "https://pucminas.instructure.com/courses/11/modules/items/5",
+       "locked_for_user": false,
+       "page_url": null,
+       "content_id": null,
+       "external_url": "https://videos.example/v?id=9&token=segredo"
+      },
+      {
+       "id": 6,
+       "position": 2,
+       "type": "Assignment",
+       "title": "Lista 2",
+       "html_url": "https://pucminas.instructure.com/courses/11/modules/items/6",
+       "locked_for_user": true,
+       "page_url": null,
+       "content_id": 77,
+       "external_url": null
+      },
+      {
+       "id": 7,
+       "position": 3,
+       "type": "File",
+       "title": "Gabarito reservado.pdf",
+       "html_url": "https://pucminas.instructure.com/courses/11/modules/items/7",
+       "locked_for_user": true,
+       "page_url": null,
+       "content_id": 905,
+       "external_url": null
+      }
+     ]
+    },
+    {
+     "id": 101,
+     "position": 1,
+     "name": "Unidade 1: Limites",
+     "items": [
+      {
+       "id": 1,
+       "position": 1,
+       "type": "SubHeader",
+       "title": "Leituras",
+       "html_url": "https://pucminas.instructure.com/courses/11/modules/items/1",
+       "locked_for_user": false,
+       "page_url": null,
+       "content_id": null,
+       "external_url": null
+      },
+      {
+       "id": 2,
+       "position": 2,
+       "type": "Page",
+       "title": "Boas-vindas",
+       "html_url": "https://pucminas.instructure.com/courses/11/modules/items/2",
+       "locked_for_user": false,
+       "page_url": "boas-vindas",
+       "content_id": null,
+       "external_url": null
+      },
+      {
+       "id": 3,
+       "position": 3,
+       "type": "File",
+       "title": "Apostila de limites.pdf",
+       "html_url": "https://pucminas.instructure.com/courses/11/modules/items/3",
+       "locked_for_user": false,
+       "page_url": null,
+       "content_id": 901,
+       "external_url": null
+      },
+      {
+       "id": 4,
+       "position": 4,
+       "type": "Quiz",
+       "title": "",
+       "html_url": "https://pucminas.instructure.com/courses/11/modules/items/4",
+       "locked_for_user": false,
+       "page_url": null,
+       "content_id": 78,
+       "external_url": null
+      }
+     ]
+    },
+    {
+     "id": 103,
+     "position": 3,
+     "name": "Unidade 3",
+     "items": null
+    }
+   ],
+   "paginas": [
+    {
+     "url": "boas-vindas",
+     "title": "Boas-vindas",
+     "updated_at": "2026-08-03T12:00:00Z",
+     "locked_for_user": false
+    },
+    {
+     "url": "formulas",
+     "title": "Fórmulas <úteis>",
+     "updated_at": "2026-09-10T01:30:00Z",
+     "locked_for_user": false
+    },
+    {
+     "url": "reservada",
+     "title": "Página reservada",
+     "updated_at": null,
+     "locked_for_user": true
+    }
+   ],
+   "pastas": {
+    "1": "course files",
+    "2": "course files/Aulas/Unidade 1"
+   },
+   "arquivos": [
+    {
+     "id": 901,
+     "folder_id": 2,
+     "display_name": "Apostila de limites.pdf",
+     "mime_class": "pdf",
+     "size": 2411724,
+     "updated_at": "2026-08-01T10:00:00Z",
+     "locked_for_user": false
+    },
+    {
+     "id": 902,
+     "folder_id": 1,
+     "display_name": "Notas da turma.xlsx",
+     "mime_class": "xls",
+     "size": 0,
+     "updated_at": "2026-10-02T10:00:00Z",
+     "locked_for_user": false
+    },
+    {
+     "id": 903,
+     "folder_id": 2,
+     "display_name": "Aula gravada com um nome bem comprido para ver se a tabela aguenta sem quebrar a tela.mp4",
+     "mime_class": "video",
+     "size": 734003200,
+     "updated_at": "2026-10-20T10:00:00Z",
+     "locked_for_user": false
+    }
+   ],
+   "corpos": {
+    "boas-vindas": {
+     "url": "boas-vindas",
+     "title": "Boas-vindas",
+     "updated_at": "2026-08-03T12:00:00Z",
+     "locked_for_user": false,
+     "body": "<h2>Olá, turma</h2><p>Leia o <a class=\"instructure_file_link\" title=\"plano.docx\" href=\"https://pucminas.instructure.com/courses/11/files/904/download?verifier=segredo&amp;wrap=1\" data-api-endpoint=\"https://pucminas.instructure.com/api/v1/courses/11/files/904\">plano de ensino</a> e veja a <a href=\"/courses/11/pages/formulas\">página de fórmulas</a>.</p><p><img src=\"https://pucminas.instructure.com/courses/11/files/901/preview?verifier=segredo\" alt=\"capa da apostila\"></p><iframe src=\"https://videos.example/embed/9\" title=\"Aula 1\"></iframe>"
+    },
+    "formulas": {
+     "url": "formulas",
+     "title": "Fórmulas <úteis>",
+     "updated_at": "2026-09-10T01:30:00Z",
+     "locked_for_user": false,
+     "body": "<p>Derivada de x&sup2; é <img class=\"equation_image\" alt=\"LaTeX: 2x\" src=\"/equation_images/2x\">.</p><script>alert(1)</script>"
+    }
+   },
+   "citados": {
+    "904": {
+     "id": 904,
+     "folder_id": null,
+     "display_name": "plano.docx",
+     "mime_class": "doc",
+     "size": 18022,
+     "updated_at": "2026-07-30T10:00:00Z",
+     "locked_for_user": false
+    },
+    "905": null
+   }
+  },
+  {
+   "curso": {
+    "id": 12,
+    "name": "Redes Inventadas - Campus X - 2026/2",
+    "course_code": "RED",
+    "term": {
+     "name": "Graduação - 2026/2"
+    }
+   },
+   "modulos": [
+    {
+     "id": 201,
+     "position": 1,
+     "name": "Aulas",
+     "items": [
+      {
+       "id": 21,
+       "position": 1,
+       "type": "Page",
+       "title": "Roteiro",
+       "html_url": "https://pucminas.instructure.com/courses/12/modules/items/21",
+       "locked_for_user": false,
+       "page_url": "roteiro-antigo",
+       "content_id": null,
+       "external_url": null
+      },
+      {
+       "id": 22,
+       "position": 2,
+       "type": "File",
+       "title": "Camadas.pptx",
+       "html_url": "https://pucminas.instructure.com/courses/12/modules/items/22",
+       "locked_for_user": false,
+       "page_url": null,
+       "content_id": 951,
+       "external_url": null
+      },
+      {
+       "id": 23,
+       "position": 3,
+       "type": "File",
+       "title": "Camadas de novo",
+       "html_url": "https://pucminas.instructure.com/courses/12/modules/items/23",
+       "locked_for_user": false,
+       "page_url": null,
+       "content_id": 951,
+       "external_url": null
+      },
+      {
+       "id": 24,
+       "position": 4,
+       "type": "Page",
+       "title": "Fechada",
+       "html_url": "https://pucminas.instructure.com/courses/12/modules/items/24",
+       "locked_for_user": false,
+       "page_url": "fechada",
+       "content_id": null,
+       "external_url": null
+      }
+     ]
+    }
+   ],
+   "paginas": null,
+   "pastas": null,
+   "arquivos": null,
+   "corpos": {
+    "roteiro-antigo": {
+     "url": "roteiro",
+     "title": "Roteiro",
+     "updated_at": "2026-08-20T12:00:00Z",
+     "locked_for_user": false,
+     "body": "<p>Código em <a href='https://pucminas.instructure.com/files/952?verifier=segredo'>exemplo.zip</a> e um arquivo de <a href='https://pucminas.instructure.com/files/999'>outra turma</a>.</p>"
+    },
+    "fechada": null
+   },
+   "citados": {
+    "951": {
+     "id": 951,
+     "folder_id": 40,
+     "display_name": "Camadas.pptx",
+     "mime_class": "ppt",
+     "size": 5242880,
+     "updated_at": "2026-08-21T10:00:00Z",
+     "locked_for_user": false
+    },
+    "952": {
+     "id": 952,
+     "folder_id": 40,
+     "display_name": "exemplo.zip",
+     "mime_class": "zip",
+     "size": 90112,
+     "updated_at": "2026-08-22T10:00:00Z",
+     "locked_for_user": false
+    },
+    "999": null
+   }
+  },
+  {
+   "curso": {
+    "id": 13,
+    "name": "⠀",
+    "course_code": "Espaço sem nome",
+    "term": null
+   },
+   "modulos": [],
+   "paginas": [],
+   "pastas": {},
+   "arquivos": [],
+   "corpos": {},
+   "citados": {}
+  },
+  {
+   "curso": {
+    "id": 14,
+    "name": "Ética Inventada - 2026/1",
+    "course_code": "ETI",
+    "term": {
+     "name": "Graduação - 2026/1"
+    }
+   },
+   "modulos": null,
+   "paginas": [
+    {
+     "url": "leitura",
+     "title": "Leitura",
+     "updated_at": "2026-03-01T12:00:00Z",
+     "locked_for_user": false
+    }
+   ],
+   "pastas": null,
+   "arquivos": null,
+   "corpos": {},
+   "citados": {}
+  }
+ ]
+}
