@@ -1,0 +1,20 @@
+/* tela Hoje */
+.hoje-item{display:grid;grid-template-columns:128px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:7px 8px}
+.hoje-item+.hoje-item{border-top:1px solid var(--line2)}
+.hoje-item b{font-weight:500;display:block}
+.hoje-item .sub{font-size:12px}
+.hoje-nome{min-width:0;overflow-wrap:anywhere}
+.hoje-nome a{text-decoration-color:var(--line);text-underline-offset:3px}
+.hoje-nome a:hover{text-decoration-color:currentColor}
+.hoje-tags{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+.hoje-abrir{display:flex;align-items:center;gap:8px;width:100%;padding:10px 12px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.hoje-abrir:hover{background:var(--muted)}
+.hoje-abrir b{font-size:13px;font-weight:600}
+.hoje-abrir .sub{margin-left:auto}
+.hoje-abrir+.lista{border-top:1px solid var(--line)}
+.hoje-mais{padding:4px 12px 12px}
+@media(max-width:760px){
+  .hoje-item{grid-template-columns:minmax(0,1fr)}
+  .hoje-quando{display:flex;gap:8px;align-items:baseline}
+  .hoje-tags{justify-content:flex-start}
+}

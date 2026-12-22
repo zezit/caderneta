@@ -1,0 +1,16 @@
+/* tela Cursos anteriores */
+.arquivo-abrir{border:0;background:none;padding:0;color:inherit;font:inherit;font-weight:500;text-align:left;cursor:pointer;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.arquivo-abrir:hover{text-decoration-color:currentColor}
+.arquivo-nome{overflow-wrap:anywhere}
+.arquivo-topo{flex-wrap:wrap}
+.arquivo-topo h2{font-size:15px}
+.arquivo-todos{padding:10px 12px;border-bottom:1px solid var(--line)}
+.arquivo-guardar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between}
+.arquivo-abas{flex-wrap:wrap}
+.arquivo-todos .btn,.arquivo-guardar .btn{white-space:normal;height:auto;min-height:32px;padding-block:5px;text-align:left}
+.arquivo-nota{padding:10px 12px;border-bottom:1px solid var(--line)}
+.arquivo-ver{text-decoration:none}
+.arquivo-modulos{display:grid;gap:14px;padding:12px}
+.arquivo-modulos h3{font-size:13px;font-weight:600}
+.arquivo-modulos ul{margin:4px 0 0;padding-left:18px;color:var(--fg2)}
+.arquivo-modulos li{overflow-wrap:anywhere}

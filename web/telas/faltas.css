@@ -1,0 +1,8 @@
+.faltas-conta{padding:12px 14px;display:grid;gap:4px}
+.faltas-conta strong{font-size:19px;font-weight:600}
+.faltas-conta .barra-p{margin:0 0 4px}
+.faltas-aviso{display:flex;gap:8px;align-items:flex-start;padding:8px 14px;border-top:1px solid var(--line);color:var(--fg2);font-size:13px}
+.faltas-aviso svg{color:var(--warn);margin-top:1px}
+.faltas-datas{list-style:none;margin:0;padding:12px 14px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px 16px}
+.faltas-datas b{font-weight:500}
+.faltas-datas small{display:block;color:var(--fg2);font-size:12px}

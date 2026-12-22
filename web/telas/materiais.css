@@ -1,0 +1,43 @@
+.materiais{display:grid;grid-template-columns:232px minmax(0,1fr);gap:14px;align-items:start}
+.materiais a.btn{text-decoration:none}
+.materiais .btn[aria-disabled=true]{opacity:.45;cursor:default}
+.materiais .btn[aria-disabled=true]:hover{background:var(--card)}
+.materiais-mais{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;padding:12px;border-top:1px solid var(--line)}
+.materiais-cursos .item{grid-template-columns:minmax(0,1fr)}
+.materiais-cursos .item[aria-pressed=true]{background:var(--muted)}
+.materiais-curso>.topo h2{min-width:0;overflow-wrap:anywhere}
+.materiais-curso>.topo input{width:min(240px,55%)}
+.materiais-barra{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding:10px 12px}
+.materiais-barra small{font-size:12px;font-weight:400;color:var(--fg2)}
+.materiais-nota{padding:0 12px 10px;font-size:12px}
+.materiais-modulo{border-top:1px solid var(--line);padding:12px}
+.materiais-modulo h3{font-size:13px;font-weight:600;margin-bottom:4px}
+.materiais-modulo ul{list-style:none;margin:0;padding:0}
+.materiais-modulo li{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(76px,auto);gap:4px 12px;align-items:center;min-height:34px;padding:3px 0}
+.materiais-modulo li+li{border-top:1px solid var(--line2)}
+.materiais-modulo li .sub{font-size:12px}
+.materiais-modulo .materiais-titulo{display:block;color:var(--fg2);font-size:12px;padding-top:10px}
+.materiais-nome{overflow-wrap:anywhere}
+.materiais-link{border:0;background:none;padding:0;font:inherit;color:inherit;text-align:left;text-decoration:underline;cursor:pointer}
+.materiais-acao{white-space:nowrap;text-align:right}
+.materiais-acao .btn+.btn{margin-left:6px}
+td.materiais-quebra{overflow-wrap:anywhere}
+.materiais-curso .rolagem{border-top:1px solid var(--line)}
+.materiais-paginas{border-top:1px solid var(--line)}
+.materiais-paginas .item{grid-template-columns:minmax(0,1fr) auto}
+.materiais-paginas .item span span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.materiais-pagina{border-top:1px solid var(--line);padding:12px;display:grid;gap:10px}
+.materiais-pagina h2{font-size:15px}
+.materiais-pagina .pagina{min-height:min(70vh,640px)}
+.materiais-volta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.materiais-volta a{margin-left:auto}
+@media(max-width:980px){
+  .materiais{grid-template-columns:minmax(0,1fr)}
+  .materiais-cursos .lista{display:flex;overflow-x:auto}
+  .materiais-cursos li{flex:0 0 180px}
+}
+@media(max-width:760px){
+  .materiais-modulo li{grid-template-columns:minmax(0,1fr) auto}
+  .materiais-modulo li>.sub{grid-row:2}
+  .materiais-modulo li>.materiais-acao{grid-row:1/3;grid-column:2}
+}

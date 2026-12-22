@@ -1,0 +1,7 @@
+.novidades-item{display:grid;grid-template-columns:8px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:7px 8px;border:0;border-radius:7px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.novidades-item:hover{background:var(--muted)}
+.novidades-ponto{width:7px;height:7px;border-radius:50%}
+.novidades-ponto:has(span){background:var(--ring)}
+.novidades-nome b{display:block;font-weight:500;overflow-wrap:anywhere}
+.novidades-nome .sub{font-size:12px}
+@media(max-width:760px){.novidades-item{grid-template-columns:8px minmax(0,1fr);align-items:start}.novidades-item .tag{grid-column:2;justify-self:start}.novidades-ponto{margin-top:7px}}

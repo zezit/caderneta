@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 66" role="img" aria-label="Caderneta">
+  <style>.t{fill:#18181b}.s{stroke:#18181b}.f{fill:#059669}@media(prefers-color-scheme:dark){.t{fill:#ececef}.s{stroke:#ececef}.f{fill:#34d399}}</style>
+  <path class="f" d="M38 50h9v13l-4.5-3.6L38 63z"/>
+  <path class="t" d="M17 3h-1a7 7 0 0 0-7 7v38a7 7 0 0 0 7 7h1z"/>
+  <path class="t" fill-rule="evenodd" d="M20 3h28a7 7 0 0 1 7 7v38a7 7 0 0 1-7 7H20zM29.5 14a3 3 0 0 0-3 3v15a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3V17a3 3 0 0 0-3-3z"/>
+  <path fill="none" class="s" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="m32 24.7 4 4 7.5-8"/>
+</svg>

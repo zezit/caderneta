@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caderneta</title>
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="telas.css">
+</head>
+<body>
+<aside aria-label="Telas"></aside>
+<div><header></header><main class="corpo" id="tela" tabindex="-1"></main></div>
+<dialog id="painel" aria-labelledby="painel-t"></dialog>
+<dialog id="busca" aria-label="Busca geral"><div>
+<input type="text" id="busca-campo" role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list" aria-label="Buscar em todas as telas" placeholder="Buscar em todas as telas" autocomplete="off" spellcheck="false">
+<ul id="busca-lista" role="listbox" aria-label="Resultados" hidden></ul>
+<p id="busca-nota" class="sub" role="status"></p>
+</div></dialog>
+<div id="menu" hidden></div>
+<div id="toast" role="status" hidden></div>
+<script src="regras.js"></script>
+<script src="tabela.js"></script>
+<script src="modulos.js"></script>
+<script src="busca.js"></script>
+<script src="telas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
