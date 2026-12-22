@@ -17,4 +17,5 @@ test "$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'X-PUC: 1' "http://$ap
 sleep 6
 curl -sf "http://$app/api/status" | grep -q '"rodando": true'
 docker exec "$nome" sh -c 'ls /dados/data/perfil >/dev/null'
+docker exec "$nome" sh -c 'grep -qs matchbox /proc/[0-9]*/comm'      # sem ele, ninguém digita na janela
 echo "Imagem conferida."

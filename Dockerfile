@@ -5,7 +5,9 @@ ENV PLAYWRIGHT_BROWSERS_PATH=/navegador PATH=/app/.venv/bin:$PATH PYTHONDONTWRIT
 WORKDIR /app
 
 # O login do Canvas pede uma janela: tela virtual (xvfb), espelhada no navegador da pessoa (x11vnc e noVNC).
-RUN apt-get update && apt-get install -y --no-install-recommends tini tzdata libatomic1 xvfb x11vnc novnc && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends tini tzdata libatomic1 xvfb matchbox-window-manager x11vnc websockify && rm -rf /var/lib/apt/lists/*
+ADD --checksum=sha256:b1003a11b6e6e8d8f7f5e5586daae7f8ca651d8aee0aa155ff9ac841c48f52c6 https://github.com/novnc/noVNC/archive/refs/tags/v1.7.0.tar.gz /tmp/novnc.tar.gz
+RUN mkdir /novnc && tar -xzf /tmp/novnc.tar.gz -C /novnc --strip-components=1 && rm /tmp/novnc.tar.gz
 COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-dev --no-cache \
     && playwright install --with-deps chromium \
