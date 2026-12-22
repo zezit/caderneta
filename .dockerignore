@@ -1,0 +1,8 @@
+*
+!pyproject.toml
+!uv.lock
+!puc
+!web
+!config
+!docker/entrar.sh
+**/__pycache__

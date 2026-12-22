@@ -1,0 +1,13 @@
+# docker compose up
+services:
+  caderneta:
+    image: ghcr.io/zezit/caderneta:latest
+    build: .
+    ports:                          # só este computador acessa
+      - "127.0.0.1:8765:8765"       # o app
+      - "127.0.0.1:6080:6080"       # a janela de login do Canvas
+    volumes:
+      - caderneta:/dados            # seus dados e seu login
+volumes:
+  caderneta:
+    name: caderneta
