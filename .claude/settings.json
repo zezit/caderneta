@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": ["Bash(make test)", "Bash(make check)", "Bash(uv run pytest:*)", "Bash(node --test:*)", "Bash(node --check:*)"],
+    "deny": ["Read(./.env)", "Read(./.env.novo)", "Read(./data/**)"],
+    "ask": ["Bash(git push:*)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Read|Edit|Write|Bash|Grep|Glob", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/proteger.py\"" }] }
+    ],
+    "PostToolUse": [
+      { "matcher": "Edit|Write", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/testar.py\"", "timeout": 60 }] }
+    ]
+  }
+}
