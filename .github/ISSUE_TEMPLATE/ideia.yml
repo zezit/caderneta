@@ -1,0 +1,11 @@
+name: Ideia
+description: Uma pergunta do dia a dia que o app ainda não responde
+labels: [enhancement]
+body:
+  - type: textarea
+    id: pergunta
+    attributes: {label: Que pergunta você quer responder, description: "Ex.: quando abre a rematrícula?"}
+    validations: {required: true}
+  - type: textarea
+    id: hoje
+    attributes: {label: Como você descobre isso hoje, description: "Em que página do SGA ou do Canvas."}

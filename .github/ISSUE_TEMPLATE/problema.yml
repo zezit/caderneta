@@ -1,0 +1,27 @@
+name: Algo não funcionou
+description: Uma leitura deu erro, um número está errado ou uma tela quebrou
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Esta página é pública.** Não cole senhas nem o conteúdo de `data/` ou `.env`, e cubra nomes, notas e matrícula nas imagens."
+  - type: textarea
+    id: aconteceu
+    attributes: {label: O que aconteceu, description: "O que você fez, o que esperava e o que apareceu."}
+    validations: {required: true}
+  - type: input
+    id: mensagem
+    attributes: {label: Mensagem de erro, description: "A que aparece na tela Dados, se houver."}
+  - type: input
+    id: curso
+    attributes: {label: "Curso, campus e turno", description: "Opcional, mas ajuda muito: as páginas mudam entre cursos."}
+  - type: input
+    id: sistema
+    attributes: {label: Sistema, placeholder: "Windows 11 com Docker, Ubuntu 24.04, macOS..."}
+    validations: {required: true}
+  - type: checkboxes
+    id: privado
+    attributes:
+      label: Antes de enviar
+      options:
+        - {label: "Conferi que não há dado pessoal aqui, meu ou de outra pessoa.", required: true}

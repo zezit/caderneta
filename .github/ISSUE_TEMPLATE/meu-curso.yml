@@ -1,0 +1,17 @@
+name: Testei no meu curso
+description: Conte se funcionou em outro curso, campus ou turno
+labels: [compatibilidade]
+body:
+  - type: markdown
+    attributes:
+      value: "**Esta página é pública.** Só o curso, o campus e o turno bastam: não informe notas, matrícula nem nomes."
+  - type: input
+    id: curso
+    attributes: {label: "Curso, campus e turno"}
+    validations: {required: true}
+  - type: textarea
+    id: certo
+    attributes: {label: Telas que funcionaram}
+  - type: textarea
+    id: errado
+    attributes: {label: Telas com erro ou número diferente do oficial, description: "Descreva a diferença sem copiar os valores."}
