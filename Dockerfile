@@ -1,4 +1,4 @@
-FROM python:3.12-slim-trixie
+FROM python:3.15-slim-trixie
 
 COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
 ENV PLAYWRIGHT_BROWSERS_PATH=/navegador PATH=/app/.venv/bin:$PATH PYTHONDONTWRITEBYTECODE=1 TZ=America/Sao_Paulo
