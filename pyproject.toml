@@ -1,0 +1,22 @@
+[project]
+name = "caderneta"
+version = "0.1.0"
+description = "SGA e Canvas da PUC Minas num lugar só, no seu computador"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.47",
+    "pdfplumber>=0.11",
+    "pypdfium2>=5.16.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-xdist>=3.9.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

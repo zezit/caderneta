@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Confere o formato: <emoji> <tipo>(<escopo>): <mensagem>"""
+import re
+import sys
+
+linha = open(sys.argv[1], encoding="utf-8").readline().rstrip("\n")
+if linha.startswith(("Merge ", "Revert ")):
+    sys.exit(0)
+if not re.match(r"^[^\w\s]\S* (feat|fix|perf|refactor|style|test|docs|chore)(\([a-z0-9-]+\))?: \S", linha) or len(linha) > 72:
+    sys.exit(f"Mensagem fora do padrão: {linha!r}\nUse: ✨ feat(canvas): lê avisos (até 72 caracteres)")
