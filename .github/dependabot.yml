@@ -14,3 +14,5 @@ updates:
     directory: /
     schedule: {interval: monthly}
     commit-message: {prefix: "🔧 chore(docker)"}
+    ignore:                         # a versão do Python muda junto com os testes
+      - {dependency-name: python, update-types: ["version-update:semver-major", "version-update:semver-minor"]}
